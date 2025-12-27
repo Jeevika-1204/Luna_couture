@@ -1,0 +1,346 @@
+
+
+/* CONTACT LINKS */
+
+
+.contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: black;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-size: 1rem;
+}
+
+/* ICON STYLE */
+.contact-link i {
+  font-size: 1.2rem;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+/* HOVER EFFECT */
+.contact-link:hover {
+  color: var(--accent); /* gold */
+}
+
+.contact-link:hover i {
+  transform: scale(1.2);
+  color: var(--accent);
+}
+.contact-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+/* Glass Effect */
+.glass-box {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-radius: 15px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+  padding: 30px;
+  color:black;
+}
+
+.contact-info i {
+  color: var(--accent);
+  font-size: 18px;
+  margin-right: 10px;
+}
+
+.bb{
+  background: url('assets/images/bb1.jpg') no-repeat center center/cover;
+}
+.ab
+{
+    background: url('assets/images/bb1.jpg') no-repeat center center/cover;
+}
+
+/* ===============================
+   FULL PAGE PRODUCT VIEW
+================================ */
+
+.product-page-section {
+  min-height: calc(100vh - 120px); 
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+}
+
+.product-img-large {
+  max-height: 450px;
+  object-fit: contain;
+  transition: transform 0.4s ease;
+}
+
+.product-img-large:hover {
+  transform: scale(1.05);
+}
+
+.product-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.2rem;
+}
+
+.product-desc {
+  font-size: 1rem;
+  color: #555;
+  max-width: 500px;
+}
+
+.product-price {
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--accent);
+}
+
+
+/* ===============================
+   SHOP PAGE STYLING
+================================ */
+
+/* Shop section background */
+.shop-section {
+  background: #f8f9fa;
+}
+
+/* Product card */
+.shop-card {
+  border: none;
+  border-radius: 14px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shop-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+/* Product image */
+.shop-img {
+  height: 260px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.shop-card:hover .shop-img {
+  transform: scale(1.05);
+}
+
+/* Product name */
+.shop-title {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+/* Price */
+.shop-price {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #198754;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+.shop-btn {
+  border-radius: 30px;
+  font-size: 0.85rem;
+}
+
+/* ===============================
+   CART PAGE STYLING
+================================ */
+
+.cart-card {
+  border-radius: 12px;
+  border: none;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.cart-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.cart-item:last-child {
+  border-bottom: none;
+}
+
+.cart-item-name {
+  font-weight: 600;
+}
+
+.cart-empty {
+  text-align: center;
+  color: #777;
+  padding: 30px 0;
+}
+
+/* ===============================
+   ORDER / CHECKOUT PAGE
+================================ */
+
+.order-card {
+  border: none;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.order-summary {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+.order-summary p {
+  margin-bottom: 6px;
+}
+
+.order-summary b {
+  font-size: 1.1rem;
+}
+/* ===============================
+   BACK TO SHOP ARROW
+================================ */
+
+.back-to-shop {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 15px;
+  color: #000;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.back-to-shop i {
+  font-size: 1.2rem;
+}
+
+.back-to-shop:hover {
+  color: #198754;
+  text-decoration: none;
+}
+
+
+/* =========================
+   HOME HERO
+========================= */
+.home-hero {
+  height: 40vh;
+  display: flex;
+  align-items: center;
+  /*background: #f7f7f7;*/
+}
+
+.home-hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+}
+
+.home-hero p {
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* =========================
+   CONTENT BOXES
+========================= */
+.home-box {
+  background: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.home-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.option-box {
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.option-box:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+.product-preview {
+  height: 180px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.08);
+  font-weight: 600;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.product-preview:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.12);
+}
+
+/* =========================
+   ANIMATIONS
+========================= */
+.animate-fade {
+  animation: fadeIn 1.2s ease forwards;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-up {
+  opacity: 0;
+  transform: translateY(40px);
+  animation: slideUp 1s ease forwards;
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   BUTTON HOVER
+========================= */
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+
+.hoo{
+  background: url('assets/images/bb1.jpg') no-repeat center center/cover;
+}
